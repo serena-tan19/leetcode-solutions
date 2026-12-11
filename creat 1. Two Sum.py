@@ -1,3 +1,8 @@
+# Problem Link: https://leetcode.com/problems/two-sum/
+# Approach: Brute force - check every pair of numbers.
+# Time Complexity: 0(n^2)
+# Space Complexity: 0(1)
+
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
      # Brute force approach: check every pair of numbers
